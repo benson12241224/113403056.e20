@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positioning and Table Styling</title>
+    <style>
+        /* General page reset for cleaner look */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* --- Table Styling --- */
+        table {
+            border-collapse: collapse;
+            width: 250px;
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #666666; /* Dark gray background */
+            color: white;              /* White text for contrast */
+            font-weight: bold;
+        }
+
+        /* Alternating row colors (Yellow for odd rows) */
+        tbody tr:nth-child(odd) {
+            background-color: #FFFF66; 
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: white;
+        }
+
+        /* --- Fixed Div Styling --- */
+        .fixed-box {
+            position: fixed;           /* Fixes the element relative to the viewport */
+            top: 40px;                 /* Distance from the top */
+            right: 40px;               /* Distance from the right */
+            border: 3px solid #6BA84F; /* Thick green border */
+            padding: 10px;
+            width: 140px;
+            font-family: "Times New Roman", Times, serif; 
+            background-color: white;   /* Ensures content behind it doesn't bleed through */
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Firstname</th>
+                <th>Lastname</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="fixed-box">
+        This div element has position: fixed;
+    </div>
+
+</body>
+</html>
